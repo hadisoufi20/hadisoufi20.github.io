@@ -26,8 +26,8 @@ a:hover{color:var(--gold)}
 .brand{display:flex;flex-direction:column;line-height:1.1}
 .brand b{font:400 22px/1.1 var(--serif);color:var(--ink);letter-spacing:-.01em}
 .brand small{font:600 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:7px}
-.nav{display:flex;gap:clamp(18px,3vw,34px);list-style:none;margin:0;padding:0}
-.nav a{font:400 12.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding:12px 0;display:inline-block}
+.nav{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,34px);list-style:none;margin:0;padding:0}
+.nav a{white-space:nowrap;font:400 12.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding:12px 0;display:inline-block}
 .nav a:hover,.nav a[aria-current=page]{color:var(--ink)}
 .nav a[aria-current=page]{box-shadow:inset 0 -1px 0 var(--gold)}
 
@@ -193,7 +193,7 @@ footer p{margin:0;max-width:640px}
 }
 @media (max-width:640px){
   .top .wrap{flex-direction:column;align-items:flex-start;justify-content:center;padding-top:16px;padding-bottom:6px;gap:6px}
-  .nav{gap:20px}
+  .nav{gap:0 20px}
   .status,dl.facts{grid-template-columns:1fr}
   .status{gap:10px}
   dl.facts dt{border-bottom:0;padding-bottom:0}
