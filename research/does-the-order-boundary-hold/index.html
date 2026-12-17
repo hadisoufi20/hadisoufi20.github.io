@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does the Order Boundary Hold? — Hadi Soufi</title>
+<meta name="description" content="A pre-registered source audit of 40 open-source trading agents: is the same order safe to submit again after a timeout, an error or a restart?">
+<link rel="canonical" href="https://hadisoufi.com/research/does-the-order-boundary-hold/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Hadi Soufi">
+<meta name="theme-color" content="#0A1020">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hadi Soufi">
+<meta property="og:title" content="Does the Order Boundary Hold? — Hadi Soufi">
+<meta property="og:description" content="A pre-registered source audit of 40 open-source trading agents: is the same order safe to submit again after a timeout, an error or a restart?">
+<meta property="og:url" content="https://hadisoufi.com/research/does-the-order-boundary-hold/">
+<meta property="og:image" content="https://hadisoufi.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hadi Soufi — AI Systems Architect">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Does the Order Boundary Hold? — Hadi Soufi">
+<meta name="twitter:description" content="A pre-registered source audit of 40 open-source trading agents: is the same order safe to submit again after a timeout, an error or a restart?">
+<meta name="twitter:image" content="https://hadisoufi.com/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/newsreader-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<link rel="me" href="https://orcid.org/0009-0009-4656-5983"><link rel="me" href="https://github.com/hadisoufi20"><link rel="me" href="https://www.linkedin.com/in/hadi-soufi-463170266">
+<meta name="citation_title" content="Does the Order Boundary Hold? A Pre-Registered Source Audit of Execution-Safety Semantics in Open-Source Trading Agents"><meta name="citation_author" content="Soufi, Hadi"><meta name="citation_publication_date" content="2026/12/16"><meta name="citation_publisher" content="SSRN"><meta name="citation_abstract_html_url" content="https://hadisoufi.com/research/does-the-order-boundary-hold/"><meta name="citation_doi" content="10.2139/ssrn.7795060">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ScholarlyArticle","@id":"https://hadisoufi.com/research/does-the-order-boundary-hold/#article","headline":"Does the Order Boundary Hold?","name":"Does the Order Boundary Hold? A Pre-Registered Source Audit of Execution-Safety Semantics in Open-Source Trading Agents","alternativeHeadline":"A Pre-Registered Source Audit of Execution-Safety Semantics in Open-Source Trading Agents","author":{"@id":"https://hadisoufi.com/#person"},"datePublished":"2026-12-16","publisher":{"@type":"Organization","name":"SSRN"},"url":"https://hadisoufi.com/research/does-the-order-boundary-hold/","sameAs":["https://ssrn.com/abstract=7795060","https://doi.org/10.2139/ssrn.7795060"],"identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.2139/ssrn.7795060"},"abstract":"Open-source trading agents can send orders to real venues. When a request times out, a process restarts, market data ages or two decisions run at once, correct behaviour depends on code at the order boundary, not on the decision model. We audited the source code of 40 open-source trading agents that send orders from an automated decision, drawn in a pre-registered random order from a frame of 265 GitHub repositories (245 after excluding 20 pilot repositories). Each repository was coded at a fixed commit on five criteria: idempotent order submission (C1, primary), freshness of market state at submission (C2), reconciliation with the venue (C3), a durable decision record before submission (C4) and concurrency-safe limit reservation (C5). Two language models from different vendors coded all 40 repositories independently: claude-sonnet-5-5 and GPT-6.1 Terra. The registered primary hypothesis was that fewer than half of the repositories implement idempotent submission. Counting a repository as implementing C1 if either coder coded it Full, Delegated or Undetermined, 4 of 40 (10 %; 95 % Wilson interval 4.0 % to 23.1 %) did, and the one-sided exact test rejected the null hypothesis of one half or more (p = 9.3 × 10⁻⁸). Agreement on C1 met the registered rule only at its threshold: raw agreement was 0.90 with a dominant category above 85 %, while Cohen's kappa was −0.05, and the two coders did not agree on any single repository as implementing C1. Both coders coded 27 of the 40 repositories Partial on C1: a protection that is present but holds only on some paths, for some failures or in process memory. Agreement on the other criteria ranged from kappa 0.11 (C3) to 0.70 (C4). The result is a statement about what the code at the commit does under a registered definition; it is not about losses, about repositories in operation, or about venue-side duplicate rules. Both coders are language models and the study has no human coder; this is stated as the main limitation.","inLanguage":"en"},{"@type":"Person","@id":"https://hadisoufi.com/#person","name":"Hadi Soufi","url":"https://hadisoufi.com/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><b>Hadi Soufi</b><small>AI Systems Architect</small></a>
+<nav aria-label="Primary"><ul class="nav"><li><a href="/about/">About</a></li><li><a href="/research/" aria-current="page">Research</a></li><li><a href="/zvakthor/">ZVAKTHOR</a></li><li><a href="/books/">Books</a></li><li><a href="/audits/">Audits</a></li></ul></nav>
+</div></header>
+<main id="main">
+
+<div class="page-head"><div class="wrap"><p class="crumb"><a href="/research/">Research</a> / Paper 07</p>
+<p class="kicker">SSRN Working Paper · posted 16 December 2026</p><h1 class="h3" style="font-size:clamp(32px,4vw,52px);max-width:900px">Does the Order Boundary Hold?</h1><p class="lede" style="margin-top:20px;max-width:900px">A Pre-Registered Source Audit of Execution-Safety Semantics in Open-Source Trading Agents</p></div></div>
+<section class="first" style="padding-top:0"><div class="wrap"><div class="prose">
+<p class="muted">Hadi Soufi</p>
+<h2 style="margin-top:8px">Abstract</h2>
+<p>Open-source trading agents can send orders to real venues. When a request times out, a process restarts, market data ages or two decisions run at once, correct behaviour depends on code at the order boundary, not on the decision model. We audited the source code of 40 open-source trading agents that send orders from an automated decision, drawn in a pre-registered random order from a frame of 265 GitHub repositories (245 after excluding 20 pilot repositories). Each repository was coded at a fixed commit on five criteria: idempotent order submission (C1, primary), freshness of market state at submission (C2), reconciliation with the venue (C3), a durable decision record before submission (C4) and concurrency-safe limit reservation (C5). Two language models from different vendors coded all 40 repositories independently: claude-sonnet-5-5 and GPT-6.1 Terra. The registered primary hypothesis was that fewer than half of the repositories implement idempotent submission. Counting a repository as implementing C1 if either coder coded it Full, Delegated or Undetermined, 4 of 40 (10 %; 95 % Wilson interval 4.0 % to 23.1 %) did, and the one-sided exact test rejected the null hypothesis of one half or more (p = 9.3 × 10⁻⁸). Agreement on C1 met the registered rule only at its threshold: raw agreement was 0.90 with a dominant category above 85 %, while Cohen's kappa was −0.05, and the two coders did not agree on any single repository as implementing C1. Both coders coded 27 of the 40 repositories Partial on C1: a protection that is present but holds only on some paths, for some failures or in process memory. Agreement on the other criteria ranged from kappa 0.11 (C3) to 0.70 (C4). The result is a statement about what the code at the commit does under a registered definition; it is not about losses, about repositories in operation, or about venue-side duplicate rules. Both coders are language models and the study has no human coder; this is stated as the main limitation.</p>
+<p><a class="btn gold" href="https://ssrn.com/abstract=7795060">Read on SSRN</a></p>
+<p>Pre-registration: <a class="ext" href="https://doi.org/10.17605/OSF.IO/7QG3P">OSF Registries, DOI 10.17605/OSF.IO/7QG3P</a>, with two amendments</p><p>Data and materials: <a class="ext" href="https://github.com/hadisoufi20/paper7-order-boundary-audit-data">GitHub, release v1.0</a></p>
+<h2>Cite</h2>
+<p class="cite">Soufi, H. (2026). <i>Does the Order Boundary Hold? A Pre-Registered Source Audit of Execution-Safety Semantics in Open-Source Trading Agents</i>. SSRN Working Paper. https://doi.org/10.2139/ssrn.7795060</p>
+<pre class="cite" id="bib">@misc{soufi2026order,
+  author       = {Soufi, Hadi},
+  title        = {Does the Order Boundary Hold? A Pre-Registered Source Audit of Execution-Safety Semantics in Open-Source Trading Agents},
+  year         = {2026},
+  howpublished = {SSRN Working Paper},
+  doi          = {10.2139/ssrn.7795060},
+  url          = {https://doi.org/10.2139/ssrn.7795060}
+}</pre>
+<button class="copy" type="button" data-copy="bib">Copy BibTeX</button>
+</div></div></section>
+<script>document.querySelector('[data-copy]').addEventListener('click',function(){var b=this;navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy BibTeX'},1600)})})</script>
+
+</main>
+<footer><div class="wrap">
+<p>© 2026 Hadi Soufi · Istanbul, Türkiye · <a href="mailto:hadi@hadisoufi.com">hadi@hadisoufi.com</a></p>
+<p>This site describes research and system architecture. It is not an offer of securities, an investment recommendation, or a performance claim.</p>
+</div></footer>
+</body>
+</html>
