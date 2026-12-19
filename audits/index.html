@@ -37,6 +37,7 @@
 .packages{grid-template-columns:repeat(2,minmax(0,1fr))}
 .packages .card{display:flex;flex-direction:column}
 .packages .main{border-color:var(--gold)}
+@media (min-width:901px){.packages .card h3{min-height:3.4em}}
 .packages ul{padding-left:1.1em;margin:0 0 20px;font-size:15.5px}
 .packages li{margin:.5em 0}.packages li::marker{color:var(--gold)}
 .packages .price{font:400 30px/1.2 var(--serif);color:var(--ink);margin:0 0 6px}
@@ -92,7 +93,7 @@
 <div class="cards packages">
 <div class="card"><p class="kicker">01</p><h3>Quick review</h3><p class="price">750 USD</p><p>Delivered in 2 working days</p><ul><li>One risk area, for example duplicate orders or restart behaviour</li><li>Up to 500 lines of code</li><li>A written note of 1 to 2 pages</li><li>Fully credited against a full audit ordered within 30 days</li></ul><p class="st"><b>Best for</b>One EA before it goes on a funded or live account.</p></div>
 <div class="card main"><p class="kicker">02</p><h3>Full reliability audit</h3><p class="price">From 1,800 USD</p><p>One EA, one version, up to 10 working days</p><ul><li>All twelve checks that apply to your EA</li><li>Strategy Tester runs with a written test plan</li><li>Comparison with your own live trade history</li><li>Restart and disconnect tests on a demo account</li><li>Evidence for every finding and one round of written questions and answers on the report</li></ul><p class="st"><b>Best for</b>EAs sold to customers, or run with significant capital.</p></div>
-<div class="card"><p class="kicker">03</p><h3>AI agent and integration reliability audit</h3><p class="price">From 3,500 USD</p><p>One agent or one integration, one fixed version</p><ul><li>Write operations repeated by retries, such as duplicate orders, invoices or payments</li><li>Behaviour after a timeout, disconnect or restart</li><li>Hard limits on agent actions, and whether they hold</li><li>Repeatability and sensitivity to input order</li><li>Traceability of each decision</li><li>Written report with evidence, measured separated from inferred, and one round of written questions and answers</li></ul><p><a href="/audits/ai-agents/" style="text-decoration:underline">Details: AI agents and MCP integrations</a></p><p class="st"><b>Best for</b>Teams whose agents or integrations write to money, orders or customer records.</p></div>
+<div class="card"><p class="kicker">03</p><h3>AI agent and integration reliability audit</h3><p class="price">From 3,500 USD</p><p>One agent or one integration, one fixed version, up to 15 working days</p><ul><li>Write operations repeated by retries, such as duplicate orders, invoices or payments</li><li>Behaviour after a timeout, disconnect or restart</li><li>Hard limits on agent actions, and whether they hold</li><li>Repeatability and sensitivity to input order</li><li>Traceability of each decision</li><li>Written report with evidence, measured separated from inferred, and one round of written questions and answers</li></ul><p><a href="/audits/ai-agents/" style="text-decoration:underline">Details: AI agents and MCP integrations</a></p><p class="st"><b>Best for</b>Teams whose agents or integrations write to money, orders or customer records.</p></div>
 <div class="card"><p class="kicker">04</p><h3>Guardrail retainer</h3><p class="price">On request</p><p>Monthly, after a first audit</p><ul><li>Review of code changes before they go live</li><li>Monthly check of live logs</li><li>Advice on kill switches, daily loss limits and alerts</li><li>Reply within one working day</li></ul><p class="st"><b>Best for</b>Teams whose trading bots or AI agents change often.</p></div>
 </div>
 </div></section>
@@ -101,7 +102,7 @@
 <div><p class="kicker">How it works</p><h2 class="h2">The plan comes before the result.</h2></div>
 <div class="prose">
 <h3 style="margin-top:0">1. Agree the scope</h3><p>We agree the package, price and delivery date in writing. An NDA is available.</p>
-<h3>2. Share the files</h3><p>You send the source code or compiled file, the settings files and, for a full audit, an exported trade history. I never need your account login.</p>
+<h3>2. Share the files</h3><p>You send the source code or compiled file, the settings files and, for a full audit, an exported trade history. For an AI agent or integration: repository access or a test environment. I never need your account login.</p>
 <h3>3. Test</h3><p>Checks and thresholds are written down before the tests run. Tests use a demo account, never your live account.</p>
 <h3>4. Report</h3><p>You get ranked findings with evidence. The report separates what was measured from what was inferred, and says what was not tested.</p>
 </div>
@@ -132,7 +133,7 @@
 
 <section class="contact"><div class="wrap">
 <p class="kicker">Contact</p><h2 class="h2">Tell me about your system.</h2>
-<p class="lede">What it trades, which broker it runs on, and what worries you. Please do not send passwords or account logins.</p>
+<p class="lede">What the system does (what it trades, or what the agent can write to) and what worries you. Written correspondence is preferred. Please do not send passwords or account logins.</p>
 <a class="btn gold" href="mailto:hadi@hadisoufi.com?subject=Reliability%20audit">hadi@hadisoufi.com</a>
 </div></section>
 
