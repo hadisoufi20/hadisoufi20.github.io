@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reliability Audits for AI Agents and MCP Integrations — Hadi Soufi, AI Systems Architect</title>
+<meta name="description" content="Hadi Soufi, AI systems architect, audits AI agents and MCP integrations that write to money, orders or customer records: retries, idempotency, limits, permissions and traceability. Evidence for every finding.">
+<link rel="canonical" href="https://hadisoufi.com/audits/ai-agents/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Hadi Soufi">
+<meta name="theme-color" content="#0A1020">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hadi Soufi">
+<meta property="og:title" content="Reliability Audits for AI Agents and MCP Integrations — Hadi Soufi, AI Systems Architect">
+<meta property="og:description" content="Hadi Soufi, AI systems architect, audits AI agents and MCP integrations that write to money, orders or customer records: retries, idempotency, limits, permissions and traceability. Evidence for every finding.">
+<meta property="og:url" content="https://hadisoufi.com/audits/ai-agents/">
+<meta property="og:image" content="https://hadisoufi.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hadi Soufi — AI Systems Architect">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reliability Audits for AI Agents and MCP Integrations — Hadi Soufi, AI Systems Architect">
+<meta name="twitter:description" content="Hadi Soufi, AI systems architect, audits AI agents and MCP integrations that write to money, orders or customer records: retries, idempotency, limits, permissions and traceability. Evidence for every finding.">
+<meta name="twitter:image" content="https://hadisoufi.com/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/newsreader-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<link rel="me" href="https://orcid.org/0009-0009-4656-5983"><link rel="me" href="https://github.com/hadisoufi20"><link rel="me" href="https://www.linkedin.com/in/hadi-soufi-463170266">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "@id": "https://hadisoufi.com/audits/ai-agents/#service", "name": "Reliability audit for AI agents and MCP integrations", "serviceType": "Reliability audit of AI agents and MCP integrations", "description": "Hadi Soufi, AI systems architect, audits AI agents and MCP integrations that write to money, orders or customer records: retries, idempotency, limits, permissions and traceability. Evidence for every finding.", "url": "https://hadisoufi.com/audits/ai-agents/", "provider": {"@type": "Person", "@id": "https://hadisoufi.com/#person", "name": "Hadi Soufi", "url": "https://hadisoufi.com/", "jobTitle": "AI Systems Architect"}, "offers": [{"@type": "Offer", "name": "AI agent and integration reliability audit", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "3500", "priceCurrency": "USD"}}]}</script>
+<style>
+.audit-table{width:100%;border-collapse:collapse;font-size:15.5px}
+.audit-table th{font:600 11.5px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:left;padding:0 16px 14px 0;border-bottom:1px solid var(--line)}
+.audit-table td{padding:16px 16px 16px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.audit-table td:first-child{color:var(--gold);width:3em;font-variant-numeric:tabular-nums}
+.audit-table td:nth-child(2){color:var(--ink);white-space:nowrap}
+.audit-table td:last-child,.audit-table th:last-child{padding-right:0;white-space:nowrap}
+.packages{grid-template-columns:repeat(2,minmax(0,1fr))}
+.packages .card{display:flex;flex-direction:column}
+.packages .main{border-color:var(--gold)}
+.packages ul{padding-left:1.1em;margin:0 0 20px;font-size:15.5px}
+.packages li{margin:.5em 0}.packages li::marker{color:var(--gold)}
+.packages .price{font:400 30px/1.2 var(--serif);color:var(--ink);margin:0 0 6px}
+.packages .st{margin-top:auto}
+.prose h3{margin:32px 0 8px;font-size:24px}
+@media (max-width:900px){.packages{grid-template-columns:1fr}}
+@media (max-width:640px){.audit-table thead{display:none}.audit-table tr{display:grid;grid-template-columns:2.6em 1fr auto;padding:16px 0;border-bottom:1px solid var(--line)}.audit-table td{border:0;padding:0}.audit-table td:nth-child(3){grid-column:2/4;grid-row:2;padding-top:6px}.packages .card{padding:24px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><b>Hadi Soufi</b><small>AI Systems Architect</small></a>
+<nav aria-label="Primary"><ul class="nav"><li><a href="/about/">About</a></li><li><a href="/research/">Research</a></li><li><a href="/zvakthor/">ZVAKTHOR</a></li><li><a href="/books/">Books</a></li><li><a href="/audits/" aria-current="page">Audits</a></li></ul></nav>
+</div></header>
+<main id="main">
+
+<div class="page-head"><div class="wrap">
+<p class="kicker"><a href="/audits/" style="text-decoration:underline">Audits</a> · AI agents and MCP</p>
+<h1 class="h2" style="max-width:900px">Reliability audits for AI agents and MCP integrations.</h1>
+<p class="lede" style="margin-top:28px">Your agent or integration writes to money, orders or customer records. I audit the boundary between what the model proposes and what actually executes. You get evidence and a suggested fix for every fault found.</p>
+<div class="ctas"><a class="btn gold" href="mailto:hadi@hadisoufi.com?subject=AI%20agent%20reliability%20audit">Ask about an audit</a><a class="btn" href="#package">See the package</a></div>
+</div></div>
+
+<section id="checks"><div class="wrap split">
+<div><p class="kicker">What is checked</p><h2 class="h2">Seven checks.</h2></div>
+<div class="prose"><ol style="padding-left:1.3em;margin:0"><li style="margin:.6em 0">Write operations repeated by retries: duplicate orders, invoices or payments.</li><li style="margin:.6em 0">Idempotency keys and deduplication on tool calls.</li><li style="margin:.6em 0">Behaviour after a timeout, disconnect or restart: what is replayed and what is lost.</li><li style="margin:.6em 0">Hard limits on agent actions (amounts, counts, scopes), and whether they hold under error paths.</li><li style="margin:.6em 0">MCP tool and permission scopes: what a tool can actually do compared with what it is described as doing.</li><li style="margin:.6em 0">Repeatability and sensitivity to input order.</li><li style="margin:.6em 0">Traceability: whether each decision can be reconstructed from the logs.</li></ol></div>
+</div></section>
+
+<section id="package"><div class="wrap">
+<p class="kicker">Package</p><h2 class="h2" style="margin-bottom:48px">Scope and price agreed first.</h2>
+<div class="cards packages" style="grid-template-columns:minmax(0,1fr)">
+<div class="card main"><h3>AI agent and integration reliability audit</h3><p class="price">From 3,500 USD</p><p>One agent or one integration, one fixed version</p><ul><li>Written report with evidence</li><li>Measured separated from inferred</li><li>One round of written questions and answers</li></ul><p class="st"><b>Payment</b>No payment before the scope is agreed in writing. Then 50% on agreement and 50% on delivery. A quick review is paid before work starts. Payment by bank transfer; other methods on request.</p></div>
+</div>
+</div></section>
+
+<section id="method"><div class="wrap split">
+<div><p class="kicker">Method</p><h2 class="h2">Published and pre-registered.</h2></div>
+<div class="prose">
+<p>The same method as my published source audit of open-source trading agents: <a href="https://doi.org/10.2139/ssrn.7795060" style="text-decoration:underline">Does the Order Boundary Hold? A Pre-Registered Source Audit of Execution-Safety Semantics in Open-Source Trading Agents</a>.</p>
+</div>
+</div></section>
+
+<section class="contact"><div class="wrap">
+<p class="kicker">Contact</p><h2 class="h2">Tell me about your system.</h2>
+<p class="lede">What the agent or integration does, what it can write to, and what worries you. Written correspondence is preferred. Please do not send passwords or account logins.</p>
+<a class="btn gold" href="mailto:hadi@hadisoufi.com?subject=AI%20agent%20reliability%20audit">hadi@hadisoufi.com</a>
+</div></section>
+
+</main>
+<footer><div class="wrap">
+<p>© 2026 Hadi Soufi · Istanbul, Türkiye · <a href="mailto:hadi@hadisoufi.com">hadi@hadisoufi.com</a></p>
+<p>This site describes research and system architecture. It is not an offer of securities, an investment recommendation, or a performance claim.</p>
+</div></footer>
+</body>
+</html>
