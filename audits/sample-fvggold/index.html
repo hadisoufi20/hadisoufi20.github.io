@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sample Report: Reliability Audit of the FvgGold EA — Hadi Soufi, AI Systems Architect</title>
+<meta name="description" content="A public sample of a reliability audit: FvgGold, an open-source MetaTrader 5 expert advisor. Pre-registered checks, measured results, the author's response and the full PDF.">
+<link rel="canonical" href="https://hadisoufi.com/audits/sample-fvggold/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Hadi Soufi">
+<meta name="theme-color" content="#0A1020">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hadi Soufi">
+<meta property="og:title" content="Sample Report: Reliability Audit of the FvgGold EA — Hadi Soufi, AI Systems Architect">
+<meta property="og:description" content="A public sample of a reliability audit: FvgGold, an open-source MetaTrader 5 expert advisor. Pre-registered checks, measured results, the author's response and the full PDF.">
+<meta property="og:url" content="https://hadisoufi.com/audits/sample-fvggold/">
+<meta property="og:image" content="https://hadisoufi.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hadi Soufi — AI Systems Architect">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sample Report: Reliability Audit of the FvgGold EA — Hadi Soufi, AI Systems Architect">
+<meta name="twitter:description" content="A public sample of a reliability audit: FvgGold, an open-source MetaTrader 5 expert advisor. Pre-registered checks, measured results, the author's response and the full PDF.">
+<meta name="twitter:image" content="https://hadisoufi.com/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/newsreader-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<link rel="me" href="https://orcid.org/0009-0009-4656-5983"><link rel="me" href="https://github.com/hadisoufi20"><link rel="me" href="https://www.linkedin.com/in/hadi-soufi-463170266">
+<style>
+.report{max-width:860px}
+.report h2{font-size:clamp(24px,2.2vw,30px);margin:48px 0 12px}
+.report h3{font-size:21px;margin:30px 0 8px}
+.report p,.report li{font-size:16px;color:var(--muted)}
+.report b{color:var(--ink)}
+.report code{font:13.5px/1.4 Consolas,monospace;background:rgba(255,255,255,.06);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
+.report a{text-decoration:underline;overflow-wrap:anywhere}
+.report ul,.report ol{padding-left:1.3em}
+.tw{overflow-x:auto;margin:12px 0 18px}
+.tw table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:520px}
+.tw th{font:600 11px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line)}
+.tw td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink2)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><b>Hadi Soufi</b><small>AI Systems Architect</small></a>
+<nav aria-label="Primary"><ul class="nav"><li><a href="/about/">About</a></li><li><a href="/research/">Research</a></li><li><a href="/zvakthor/">ZVAKTHOR</a></li><li><a href="/books/">Books</a></li><li><a href="/audits/" aria-current="page">Audits</a></li></ul></nav>
+</div></header>
+<main id="main">
+
+<div class="page-head"><div class="wrap">
+<p class="kicker"><a href="/audits/" style="text-decoration:underline">Audits</a> · Sample report</p>
+<h1 class="h2" style="max-width:900px">Sample report: FvgGold EA.</h1>
+<p class="lede" style="margin-top:28px">A reliability audit of an open-source MetaTrader 5 expert advisor, published as a sample of my work. The author received the report seven days before publication, with an offer to include his response. It covers software behaviour only and does not judge the strategy.</p>
+<div class="ctas"><a class="btn gold" href="/audits/sample-fvggold/REPORT_FvgGold_v2.pdf">Download the PDF</a><a class="btn" href="/audits/#packages">See packages</a></div>
+<p style="margin-top:18px;font-size:13px;color:var(--muted)">Version 2, 2026-12-21. PDF SHA-256: <code style="overflow-wrap:anywhere">a70a3f192f2b3450fd88e93c552f08641836ed670b19345dab2be5a560a2c3d0</code></p>
+</div></div>
+
+<section id="report"><div class="wrap">
+<div class="report">
+<div class="tw"><table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>Audited software</td><td><a href="https://github.com/foeed/FvgGold-EA">https://github.com/foeed/FvgGold-EA</a>, commit <code>4fa57db95d8af5bbcf52849b8e2128776febe562</code></td></tr><tr><td>Auditor</td><td>Hadi Soufi</td></tr><tr><td>Tests run</td><td>2026-12-13</td></tr><tr><td>Version 1 sent to the author</td><td>2026-12-14</td></tr><tr><td>Published</td><td>2026-12-21</td></tr><tr><td>Preregistration</td><td><a href="https://osf.io/dgwju">https://osf.io/dgwju</a> (embargoed until 2027-03-13), approved before the first tester run of this EA</td></tr></tbody></table></div>
+<p>This audit covers software behaviour and the reproducibility of published figures. It does not judge the strategy, and nothing here is investment advice.</p>
+<h2>1. Summary</h2>
+<p>The EA runs without errors, places a stop loss on every position, respects lot limits and gives identical results when a test is repeated. Four points need attention:</p>
+<div class="tw"><table><thead><tr><th>#</th><th>Finding</th><th>Severity</th><th>Basis</th></tr></thead><tbody><tr><td>F1</td><td>One unfilled pending order can stop the EA from trading for weeks or months</td><td>High</td><td>Measured, exploratory</td></tr><tr><td>F2</td><td>The supplied <code>FvgGold.set</code> replaces the H1 trend filter with the chart timeframe, without any warning</td><td>High</td><td>Measured, exploratory</td></tr><tr><td>F3</td><td>The same price zone can be traded again within minutes, including after a stop loss</td><td>Medium</td><td>Registered check 2</td></tr><tr><td>F4</td><td>Order failures are written to the log only, with no alert</td><td>Medium</td><td>Source reading (Phase A)</td></tr></tbody></table></div>
+<p>The published results for both periods were <b>not reproduced with these settings</b> (section 4).</p>
+<p>The author confirmed F1 and F2 in writing on 2026-12-15 and said he would fix both. No corrective commit had been published by 2026-12-21 (section 9).</p>
+<p>"Registered" means the check and its threshold were fixed before any result was seen. "Exploratory" means the issue was noticed while reading the results, so it was not a planned test.</p>
+<h2>2. Findings</h2>
+<h3>F1. An unfilled pending order blocks all new trades</h3>
+<p><b>What happens.</b> Limit orders are placed without an expiry. <code>MaxTrades = 1</code> counts pending orders as well as positions. If price moves away from the order, the EA waits until price returns, however long that takes.</p>
+<p><b>Evidence.</b> In the six-month run R1, three orders stayed open for a total of about 160 of 181 days:</p>
+<div class="tw"><table><thead><tr><th>Placed</th><th>Filled</th><th>Waiting time</th></tr></thead><tbody><tr><td>2026-01-05 07:00</td><td>2026-03-23 02:35</td><td>76.8 days</td></tr><tr><td>2026-03-30 07:00</td><td>2026-05-27 13:51</td><td>58.3 days</td></tr><tr><td>2026-06-05 16:00</td><td>never, test ended 2026-06-30</td><td>25.3 days</td></tr></tbody></table></div>
+<p><b>Consequence.</b> The result depends on the day the EA is started. For the same period, April to June 2026, with the same data and settings:</p>
+<div class="tw"><table><thead><tr><th>EA started on</th><th>Trades opened April to June</th><th>Net result</th></tr></thead><tbody><tr><td>2026-01-01 (R1)</td><td>8</td><td>-4.67 USD</td></tr><tr><td>2026-04-01 (R5)</td><td>56</td><td>+88.28 USD</td></tr></tbody></table></div>
+<p>In R5, all 56 trades were opened in April. One order placed on 2026-04-21 was still waiting when the test ended 70.6 days later.</p>
+<p><b>Source.</b> <code>FvgGold.mq5</code> lines 712-713 (limit includes pending orders), 745 and 769 (<code>ORDER_TIME_GTC</code>). <code>MaxAgeBars = 20</code> removes an old zone from the EA's own list (line 532), but its order stays at the broker. Pending orders are deleted only in <code>CloseEOD()</code>, which is off by default.</p>
+<p><b>Suggested fix.</b> Delete the pending order when its zone expires or is invalidated, or place it with <code>ORDER_TIME_SPECIFIED</code> and an expiry that matches <code>MaxAgeBars</code>.</p>
+<h3>F2. The settings file silently disables the H1 filter</h3>
+<p><b>What happens.</b> <code>FvgGold.set</code> stores the timeframes as text (<code>HTF_Period=PERIOD_H1</code>). In the tested terminal, the EA did not receive H1 from that text. It received <code>PERIOD_CURRENT</code>, which is the chart timeframe, here M15.</p>
+<p><b>Evidence.</b> The EA's own start-up message:</p>
+<div class="tw"><table><thead><tr><th>Settings file</th><th>Message</th></tr></thead><tbody><tr><td><code>FvgGold.set</code> as supplied</td><td><code>TF=PERIOD_CURRENT HTF=PERIOD_CURRENT</code></td></tr><tr><td>Same file with numeric values (15 and 16385)</td><td><code>TF=PERIOD_M15 HTF=PERIOD_H1</code></td></tr></tbody></table></div>
+<p>The tester report still shows <code>HTF_Period=PERIOD_H1</code> in the first case, so the report alone does not reveal the problem.</p>
+<p><b>Consequence.</b> The README describes an H1 EMA 50/200 trend filter. A user who loads the supplied file in the tester gets an M15 filter instead. The effect is large: 24 trades with the supplied file, 104 with numeric values (section 5). Loading the file on a live chart was not tested.</p>
+<p><b>Suggested fix.</b> Save the file from the terminal's own input dialog, or write <code>15</code> and <code>16385</code>. Also stop the EA at start-up if <code>HTF_Period</code> is <code>PERIOD_CURRENT</code>.</p>
+<h3>F3. Repeated entries in the same zone</h3>
+<p><b>What happens.</b> On 2026-03-24 the EA sold three times at the same zone within one 15-minute bar: 16:03:28 (take profit), 16:07:37 (stop loss) and 16:14:34 (stop loss). The positions were consecutive, never open together.</p>
+<p><b>Likely cause, from the source.</b> When price passes the middle of a zone, the zone is removed from the list. The next detection pass adds it again with <code>orderPlaced = false</code>, so the EA treats it as new (lines 522 and 541-557).</p>
+<p><b>Suggested fix.</b> Keep a list of zones already traded and check it before placing an order.</p>
+<h3>F4. Order failures are not reported</h3>
+<p>Failed orders are written with <code>Print</code> only (lines 118, 754 and 778). On an unattended account nobody is notified. Suggested fix: add <code>SendNotification</code> or <code>Alert</code> with a limit on repeated messages.</p>
+<h2>3. Registered checks</h2>
+<div class="tw"><table><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody><tr><td>1 Stop loss present</td><td>PASS</td></tr><tr><td>2 Duplicate entries on one signal bar</td><td><b>FINDING</b> (F3)</td></tr><tr><td>5 Lot limits</td><td>PASS</td></tr><tr><td>6 Dependence on tick model</td><td>PASS (24 trades in both models)</td></tr><tr><td>7 Overfitting ratio</td><td>NOT ASSESSABLE (no input is declared as optimized)</td></tr><tr><td>8 Cost sensitivity</td><td>PASS (net result changes by 5.7%, limit 25%)</td></tr><tr><td>9 Determinism</td><td>PASS (repeated run identical)</td></tr></tbody></table></div>
+<p>Source-only checks from Phase A: 4 (session clock) PASS, 10 (monitoring) FINDING (F4), 11 (settings drift) PASS, 12 (multi-account) not applicable. Check 3 (restart) was outside this registration.</p>
+<p><b>A miss in our own method.</b> Check 11 compared the settings file with the source as text and passed it. It did not catch F2, because the text matches while the loaded value does not.</p>
+<h2>4. Published results</h2>
+<div class="tw"><table><thead><tr><th>Period</th><th></th><th>Trades</th><th>Return</th><th>Win rate</th></tr></thead><tbody><tr><td>Six months</td><td>Published</td><td>64</td><td>+48.7%</td><td>45.3%</td></tr><tr><td></td><td>Measured (R1)</td><td>24</td><td>-0.31%</td><td>25.0%</td></tr><tr><td>Three months</td><td>Published</td><td>35</td><td>+5.2%</td><td>40.0%</td></tr><tr><td></td><td>Measured (R5)</td><td>56</td><td>+0.88%</td><td>50.0%</td></tr></tbody></table></div>
+<p>Verdict under the registered rule, for both periods: <b>not reproduced with these settings</b>.</p>
+<p><b>Size of the published return.</b> The README states a fixed lot of 0.01 and a starting balance of 10,000 USD. With the default stop and target distances and a contract size of 100, a normal winning trade earns about 6.75 USD. At 64 trades and a 45.3% win rate, that gives about 200 USD before losses are subtracted, compared with the published gain of 4,874 USD. A different lot, contract size or code version could explain the gap, and we ask the author to clarify.</p>
+<p><b>Setup stated by the author.</b> On 2026-12-15 the author wrote that the published figures came from MetaQuotes-Demo, XAUUSD M15, leverage 1:100, commit <code>4fa57db</code>, 2026-01-01 to 2026-07-01, with the repository's <code>FvgGold.set</code> and the H1 filter enabled. This is the setup of run R1, and of S1 with the H1 filter actually loaded (see F2). Neither reaches the published figures: 24 trades and -0.31% in R1, 104 trades and -0.49% in S1, against 64 trades and +48.7% published.</p>
+<p>Remaining differences:</p>
+<ul><li>The README names the symbol <code>XAUUSD.m</code>. MetaQuotes-Demo uses <code>XAUUSD</code>.</li><li>The figures were first published on 2026-07-21. Commit <code>4fa57db</code> is dated 2026-09-17, and the code changed in between (for example commit <code>f6226d4</code>, 2026-09-12).</li><li>Because of F1, the start date alone can change the result.</li></ul>
+<h2>4a. README history</h2>
+<p>The six-month row of the README (64 trades, 0.01 lot, +48.7%) appeared in three commits on the same day, with three starting balances:</p>
+<div class="tw"><table><thead><tr><th>Commit</th><th>Time (2026-07-21)</th><th>Balance in the README</th></tr></thead><tbody><tr><td><code>d2e055a</code></td><td>00:09</td><td>100 to 148.74 USD</td></tr><tr><td><code>2acdae4</code></td><td>00:41</td><td>1,000 to 1,487.40 USD</td></tr><tr><td><code>cd9f5f9</code></td><td>10:55</td><td>10,000 to 14,874.00 USD</td></tr></tbody></table></div>
+<p><code>FixedLot=0.01</code> is the same in the settings file of all three commits. With a fixed lot, the profit in dollars should stay about the same when the starting balance changes. A gain of 48.74 USD on 10,000 USD would be 0.49%, not 48.7%. The author was asked about this on 2026-12-15 and had not explained it by 2026-12-21. This report draws no conclusion about intent.</p>
+<h2>5. All runs</h2>
+<div class="tw"><table><thead><tr><th>Run</th><th>Setup</th><th>Trades</th><th>Net (USD)</th><th>Win rate</th></tr></thead><tbody><tr><td>R1</td><td>Real ticks, 2026-01-01 to 2026-07-01</td><td>24</td><td>-30.60</td><td>25.00%</td></tr><tr><td>R2</td><td>Identical to R1</td><td>24</td><td>-30.60</td><td>25.00%</td></tr><tr><td>R3</td><td>As R1, 1-minute OHLC</td><td>24</td><td>-31.46</td><td>33.33%</td></tr><tr><td>R4</td><td>As R1, fixed spread of 16 points</td><td>27</td><td>-32.33</td><td>29.63%</td></tr><tr><td>R5</td><td>Real ticks, 2026-04-01 to 2026-07-01</td><td>56</td><td>+88.28</td><td>50.00%</td></tr><tr><td>S1 (not registered)</td><td>As R1, numeric timeframes</td><td>104</td><td>-48.72</td><td>32.69%</td></tr><tr><td>S5 (not registered)</td><td>As R5, numeric timeframes</td><td>52</td><td>+49.95</td><td>40.38%</td></tr></tbody></table></div>
+<p>S1 and S5 were added after F2 was seen, to show the EA with its intended H1 filter. The published figures are not reached there either, and F1 remains: the last order waited 109.3 days in S1 and 46.7 days in S5 until the test ended.</p>
+<p>Setup: portable MetaTrader 5 build 6410, MetaQuotes-Demo, XAUUSD M15, 10,000 USD, leverage 1:100, zero latency. History quality was 99% real ticks for the six-month real-tick runs and 100% for the three-month runs.</p>
+<h2>6. Limitations</h2>
+<ul><li>One broker's data and one six-month period.</li><li>In the Strategy Tester, <code>TimeGMT()</code> returns simulated server time, so the session filter ran on server time. Live behaviour can differ.</li><li>Restart, disconnection and live execution were not tested.</li><li>F1 and F2 were not planned tests.</li><li>AI tools assisted with the test code and the drafting of this report. The auditor is responsible for its content.</li></ul>
+<h2>7. Deviations from the preregistration</h2>
+<p>The five registered runs were completed with the registered settings and the registered toolkit, without aborted runs. S1 and S5 are additions, not replacements.</p>
+<h2>8. Questions for the author</h2>
+<div class="tw"><table><thead><tr><th>Question (version 1)</th><th>Answer from the author, 2026-12-15</th></tr></thead><tbody><tr><td>1. Which broker, contract size, lot and exact dates produced the published figures?</td><td>MetaQuotes-Demo, XAUUSD M15, leverage 1:100, 2026-01-01 to 2026-07-01. Contract size and lot were not stated separately.</td></tr><tr><td>2. Which commit was used?</td><td><code>4fa57db</code>, the audited commit.</td></tr><tr><td>3. Is it intended that a pending order stays active after its zone has expired?</td><td>No. He said he would add an expiry so that an unfilled order cannot block trading.</td></tr></tbody></table></div>
+<p>Still open: the README history in section 4a.</p>
+<h2>9. Author response</h2>
+<ul><li><b>2026-12-14:</b> version 1 sent to the author, with publication planned for no earlier than 2026-12-21 and an offer to include his response in full.</li><li><b>2026-12-15:</b> the author confirmed F1 and F2. He said he would add an expiry to pending orders and a start-up check that stops the EA if <code>HTF_Period</code> is <code>PERIOD_CURRENT</code>. He stated the setup listed in section 8 and said he would send a short response by 2026-12-20.</li><li><b>2026-12-15:</b> he was asked to correct <code>FvgGold.set</code> as well, and about the README history (section 4a).</li><li><b>By 2026-12-21:</b> no written response and no corrective commit had been received. The latest commit in the repository was still <code>4fa57db</code>.</li></ul>
+<p>If the author sends a response or a fix, it will be added to this report free of charge, with its date. A fix will be re-tested once with the same registered toolkit.</p>
+</div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<p class="kicker">Contact</p><h2 class="h2">Want the same for your system?</h2>
+<p class="lede">What the system does, what it trades or can write to, and what worries you. Written correspondence is preferred. Please do not send passwords or account logins.</p>
+<a class="btn gold" href="mailto:hadi@hadisoufi.com?subject=Reliability%20audit">hadi@hadisoufi.com</a>
+</div></section>
+
+</main>
+<footer><div class="wrap">
+<p>© 2026 Hadi Soufi · Istanbul, Türkiye · <a href="mailto:hadi@hadisoufi.com">hadi@hadisoufi.com</a></p>
+<p>This site describes research and system architecture. It is not an offer of securities, an investment recommendation, or a performance claim.</p>
+</div></footer>
+</body>
+</html>
