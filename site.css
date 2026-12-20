@@ -95,6 +95,7 @@ dl.facts dd{color:var(--ink);font-variant-numeric:tabular-nums}
 .principle{font:400 clamp(24px,2.8vw,36px)/1.25 var(--serif);color:var(--ink);max-width:880px;margin:0 0 clamp(40px,5vw,56px)}
 .principle em{font-style:normal;color:var(--gold)}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cards3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .card{border:1px solid var(--line);border-radius:4px;padding:32px;background:linear-gradient(180deg,rgba(17,26,46,.7),rgba(17,26,46,.25))}
 .card p.kicker{margin-bottom:14px;color:var(--gold)}
 .card h3{font-size:clamp(26px,2.4vw,32px);margin-bottom:14px}

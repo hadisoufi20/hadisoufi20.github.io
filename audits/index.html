@@ -42,6 +42,7 @@
 .packages li{margin:.5em 0}.packages li::marker{color:var(--gold)}
 .packages .price{font:400 30px/1.2 var(--serif);color:var(--ink);margin:0 0 6px}
 .packages .st{margin-top:auto}
+.packages .card:last-child .st{margin-top:0}
 .prose h3{margin:32px 0 8px;font-size:24px}
 @media (max-width:900px){.packages{grid-template-columns:1fr}}
 @media (max-width:640px){.audit-table thead{display:none}.audit-table tr{display:grid;grid-template-columns:2.6em 1fr auto;padding:16px 0;border-bottom:1px solid var(--line)}.audit-table td{border:0;padding:0}.audit-table td:nth-child(3){grid-column:2/4;grid-row:2;padding-top:6px}.packages .card{padding:24px}}
@@ -103,7 +104,7 @@
 <div class="prose">
 <h3 style="margin-top:0">1. Agree the scope</h3><p>We agree the package, price and delivery date in writing. An NDA is available.</p>
 <h3>2. Share the files</h3><p>You send the source code or compiled file, the settings files and, for a full audit, an exported trade history. For an AI agent or integration: repository access or a test environment. I never need your account login.</p>
-<h3>3. Test</h3><p>Checks and thresholds are written down before the tests run. Tests use a demo account, never your live account.</p>
+<h3>3. Test</h3><p>Checks and thresholds are written down before the tests run. Tests use a demo account or a test sandbox, never your live account.</p>
 <h3>4. Report</h3><p>You get ranked findings with evidence. The report separates what was measured from what was inferred, and says what was not tested.</p>
 </div>
 </div></section>
@@ -131,7 +132,7 @@
 </div>
 </div></section>
 
-<section class="contact"><div class="wrap">
+<section class="contact" id="contact"><div class="wrap">
 <p class="kicker">Contact</p><h2 class="h2">Tell me about your system.</h2>
 <p class="lede">What the system does (what it trades, or what the agent can write to) and what worries you. Written correspondence is preferred. Please do not send passwords or account logins.</p>
 <a class="btn gold" href="mailto:hadi@hadisoufi.com?subject=Reliability%20audit">hadi@hadisoufi.com</a>
